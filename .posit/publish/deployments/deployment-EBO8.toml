@@ -11,8 +11,8 @@ id = '0199ee9d-c985-6937-ba72-950d5fe83cf5'
 dashboard_url = 'https://connect.posit.cloud/weimiao-mkt/content/0199ee9d-c985-6937-ba72-950d5fe83cf5'
 direct_url = 'https://0199ee9d-c985-6937-ba72-950d5fe83cf5.share.connect.posit.cloud'
 logs_url = 'https://connect.posit.cloud/weimiao-mkt/content/0199ee9d-c985-6937-ba72-950d5fe83cf5/history'
-deployed_at = '2025-10-16T21:26:12+01:00'
-bundle_id = '0199eeb3-984c-22b4-4308-4580ae9b6e50'
+deployed_at = '2025-10-16T22:43:16+01:00'
+bundle_id = '0199eefa-287d-7df5-9aac-b729bc311499'
 files = [
   '.posit/publish/deployments/deployment-EBO8.toml',
   '.posit/publish/kmeans-teaching-demo-SQTU.toml',

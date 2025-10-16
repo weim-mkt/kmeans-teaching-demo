@@ -124,7 +124,7 @@ generate_default_data <- function(n = 200, seed = 42) {
 }
 
 ui <- fluidPage(
-    titlePanel("MSIN0094 Week 4: How K-Means Algorithm Works"),
+    titlePanel("Marketing Analytics Week 4: How K-Means Algorithm Works"),
     sidebarLayout(
         sidebarPanel(
             fileInput(
@@ -153,7 +153,7 @@ ui <- fluidPage(
     ),
     tags$div(
         style = "position: fixed; bottom: 10px; right: 15px; font-size: 12px; color: #888;",
-        "R is the best language in the world -- Wei"
+        "R is the best language in the world! ",
     )
 )
 

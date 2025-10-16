@@ -1,5 +1,7 @@
 # K-Means Algorithm Teaching Demo
 
+Check out the live [demo](https://0199ee9d-c985-6937-ba72-950d5fe83cf5.share.connect.posit.cloud)
+
 **An Interactive Shiny App for Understanding How K-Means Clustering Works**
 
 [![R](https://img.shields.io/badge/R-4.5+-blue.svg)](https://www.r-project.org/)
